@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="az">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Türk Global | Xəbər Saytı</title>
+
+  <!-- Google Fonts: Montserrat -->
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;700;800&display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      --primary-red: #ef3140;
+      --white: #ffffff;
+      --black: #000000;
+      --gray: #f5f5f5;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Montserrat', sans-serif;
+      background-color: var(--white);
+      color: var(--black);
+      line-height: 1.6;
+    }
+
+    /* HEADER */
+    header {
+      background-color: var(--primary-red);
+      padding: 20px 40px;
+    }
+
+    .logo {
+      font-size: 32px;
+      font-weight: 800;
+      color: var(--white);
+    }
+
+    nav {
+      margin-top: 15px;
+    }
+
+    nav ul {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 18px;
+      list-style: none;
+    }
+
+    nav ul li a {
+      color: var(--white);
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 14px;
+      transition: opacity 0.3s ease;
+    }
+
+    nav ul li a:hover {
+      opacity: 0.8;
+    }
+
+    /* HERO */
+    .hero {
+      padding: 60px 40px;
+      background-color: var(--gray);
+    }
+
+    .hero h1 {
+      font-size: 36px;
+      font-weight: 700;
+      margin-bottom: 15px;
+    }
+
+    .hero p {
+      max-width: 700px;
+      font-weight: 500;
+      font-size: 16px;
+    }
+
+    /* MAIN CONTENT */
+    .container {
+      padding: 40px;
+      display: grid;
+      grid-template-columns: 2fr 1fr;
+      gap: 30px;
+    }
+
+    .main-headline {
+      position: relative;
+      margin-bottom: 30px;
+    }
+
+    .main-headline img {
+      width: 100%;
+      height: auto;
+      border-radius: 6px;
+    }
+
+    .headline-overlay {
+      position: absolute;
+      left: 20px;
+      bottom: 20px;
+      background-color: rgba(0,0,0,0.6);
+      color: var(--white);
+      padding: 12px 18px;
+      font-size: 22px;
+      font-weight: 700;
+      max-width: 80%;
+    }
+
+    .news-list {
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+    }
+
+    .news-item {
+      display: flex;
+      gap: 15px;
+      align-items: center;
+    }
+
+    .news-item img {
+      width: 120px;
+      height: 120px;
+      object-fit: cover;
+      border-radius: 8px;
+    }
+
+    .news-item h2 {
+      font-size: 16px;
+      font-weight: 700;
+    }
+
+    @media (max-width: 900px) {
+      .container {
+        grid-template-columns: 1fr;
+      }
+
+      nav ul {
+        gap: 10px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header>
+    <div class="logo">Türk Global</div>
+    <nav>
+      <ul>
+        <li><a href="#">Ana səhifə</a></li>
+        <li><a href="#">Türk dünyası</a></li>
+        <li><a href="#">Dünya</a></li>
+        <li><a href="#">Gündəm</a></li>
+        <li><a href="#">İqtisadiyyat</a></li>
+        <li><a href="#">Siyasət</a></li>
+        <li><a href="#">Səhiyyə</a></li>
+        <li><a href="#">Turizm</a></li>
+        <li><a href="#">Təhsil</a></li>
+        <li><a href="#">Mədəniyyət</a></li>
+        <li><a href="#">Haqqımızda</a></li>
+        <li><a href="#">Əlaqə</a></li>
+        <li><a href="#">Digər</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero">
+    <h1>Türk Dünyasından Operativ və Etibarlı Xəbərlər</h1>
+    <p>
+      Türk Global – türk dünyası, Azərbaycan və beynəlxalq gündəmlə bağlı
+      siyasi, iqtisadi, mədəni və sosial xəbərləri operativ şəkildə oxuculara təqdim edən müasir media platformasıdır.
+    </p>
+  </section>
+
+  <!-- MAIN -->
+  <main class="container">
+    <section class="content">
+      <!-- MAIN HEADLINE -->
+      <div class="main-headline">
+        <img src="https://via.placeholder.com/1200x500" alt="Manşet Xəbər">
+        <div class="headline-overlay">Türk Dövlətləri Zirvəsində tarixi qərarlar</div>
+      </div>
+
+      <!-- OTHER NEWS -->
+      <div class="news-list">
+        <div class="news-item">
+          <img src="https://via.placeholder.com/300x300" alt="Xəbər şəkli">
+          <h2>Azərbaycan və Orta Asiya arasında yeni iqtisadi layihələr</h2>
+        </div>
+
+        <div class="news-item">
+          <img src="https://via.placeholder.com/300x300" alt="Xəbər şəkli">
+          <h2>Türk dünyasında turizm potensialı artır</h2>
+        </div>
+
+        <div class="news-item">
+          <img src="https://via.placeholder.com/300x300" alt="Xəbər şəkli">
+          <h2>Təhsil sahəsində ortaq proqramların tətbiqi</h2>
+        </div>
+      </div>
+    </section>
+
+    <aside class="sidebar">
+      <h3>Kateqoriyalar</h3>
+      <ul>
+        <li>Türk dünyası</li>
+        <li>Dünya</li>
+        <li>Gündəm</li>
+        <li>İqtisadiyyat</li>
+        <li>Siyasət</li>
+        <li>Səhiyyə</li>
+        <li>Turizm</li>
+        <li>Təhsil</li>
+        <li>Mədəniyyət</li>
+      </ul>
+    </aside>
+  </main>
+
+  <!-- FOOTER -->
+  <footer>
+    <p>© 2025 Türk Global – Bütün hüquqlar qorunur.</p>
+  </footer>
+
+</body>
+</html>

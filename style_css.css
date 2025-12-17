@@ -1,0 +1,172 @@
+:root {
+  --primary-red: #ef3140;
+  --white: #ffffff;
+  --black: #000000;
+  --gray: #f5f5f5;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Montserrat', sans-serif;
+  background-color: var(--white);
+  color: var(--black);
+  line-height: 1.6;
+}
+
+/* HEADER */
+header {
+  background-color: var(--primary-red);
+  padding: 20px 40px;
+}
+
+.logo {
+  font-size: 32px;
+  font-weight: 800;
+  color: var(--white);
+}
+
+nav {
+  margin-top: 15px;
+}
+
+nav ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 18px;
+  list-style: none;
+}
+
+nav ul li a {
+  color: var(--white);
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 14px;
+  transition: opacity 0.3s ease;
+}
+
+nav ul li a:hover {
+  opacity: 0.8;
+}
+
+/* HERO */
+.hero {
+  padding: 60px 40px;
+  background-color: var(--gray);
+}
+
+.hero h1 {
+  font-size: 36px;
+  font-weight: 700;
+  margin-bottom: 15px;
+}
+
+.hero p {
+  max-width: 700px;
+  font-weight: 500;
+  font-size: 16px;
+}
+
+/* MAIN CONTENT */
+.container {
+  padding: 40px;
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 30px;
+}
+
+.main-headline {
+  position: relative;
+  margin-bottom: 30px;
+}
+
+.main-headline img {
+  width: 100%;
+  height: auto;
+  border-radius: 6px;
+}
+
+.headline-overlay {
+  position: absolute;
+  left: 20px;
+  bottom: 20px;
+  background-color: rgba(0,0,0,0.6);
+  color: var(--white);
+  padding: 12px 18px;
+  font-size: 22px;
+  font-weight: 700;
+  max-width: 80%;
+}
+
+.news-list {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.news-item {
+  display: flex;
+  gap: 15px;
+  align-items: center;
+}
+
+.news-item img {
+  width: 120px;
+  height: 120px;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+.news-item h2 {
+  font-size: 16px;
+  font-weight: 700;
+}
+
+.sidebar {
+  background-color: var(--gray);
+  padding: 20px;
+}
+
+.sidebar h3 {
+  font-size: 18px;
+  font-weight: 700;
+  margin-bottom: 15px;
+}
+
+.sidebar ul {
+  list-style: none;
+}
+
+.sidebar ul li {
+  margin-bottom: 10px;
+  font-size: 14px;
+  font-weight: 500;
+}
+
+/* FOOTER */
+footer {
+  background-color: var(--primary-red);
+  color: var(--white);
+  padding: 30px 40px;
+  margin-top: 40px;
+}
+
+footer p {
+  font-size: 14px;
+  font-weight: 500;
+}
+
+/* RESPONSIVE */
+@media (max-width: 900px) {
+  .container {
+    grid-template-columns: 1fr;
+  }
+
+  nav ul {
+    gap: 10px;
+  }
+}
